@@ -85,6 +85,7 @@ class Player(pygame.sprite.Sprite):
         mouse_buttons = pygame.mouse.get_pressed()
         now = pygame.time.get_ticks()
 
+
         w_key = self.weapons[self.current_weapon_idx]
         w_stats = WEAPONS[w_key]
 
@@ -119,5 +120,6 @@ class Player(pygame.sprite.Sprite):
         self.move(walls)
         if bullets_group is not None:
             self.shoot(bullets_group)
+
         self.regenerate_shield()
         self.animate()
